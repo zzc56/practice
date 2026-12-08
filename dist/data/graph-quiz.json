@@ -1,0 +1,1023 @@
+{
+ "chapters": [
+  {
+   "id": "graph-quiz",
+   "title": "图结构测验（40 题）",
+   "count": 40
+  }
+ ],
+ "questions": [
+  {
+   "id": "GQ001",
+   "number": 1,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "在一个图中，所有顶点的度数之和等于所有边数的（     ）倍。",
+   "options": [
+    "1",
+    "1/2",
+    "2",
+    "不一定"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第1题",
+   "questionType": "single",
+   "searchText": "在一个图中，所有顶点的度数之和等于所有边数的（     ）倍。 1 1/2 2 不一定 图结构 数据结构",
+   "explanation": "每条边给两个端点各贡献1度，故所有顶点度数之和=2×边数。"
+  },
+  {
+   "id": "GQ002",
+   "number": 2,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "关于AOE，下面不正确的叙述是（    ）。",
+   "options": [
+    "关键活动一定处在关键路径上；",
+    "一个活动的最晚开始时间就是该活动的起始事件（弧尾事件）的最晚发生时间减去该活动的持续时间；",
+    "AOV是AOE的基础；",
+    "一个活动的最早开始时间就是该活动的起始事件（弧尾事件）的最早发生时间；"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第2题",
+   "questionType": "single",
+   "searchText": "关于AOE，下面不正确的叙述是（    ）。 关键活动一定处在关键路径上； 一个活动的最晚开始时间就是该活动的起始事件（弧尾事件）的最晚发生时间减去该活动的持续时间； AOV是AOE的基础； 一个活动的最早开始时间就是该活动的起始事件（弧尾事件）的最早发生时间； 图结构 数据结构",
+   "explanation": "活动的最晚开始时间=该活动终点事件（弧头）的最晚发生时间−持续时间；用弧尾事件是错的。"
+  },
+  {
+   "id": "GQ003",
+   "number": 3,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "在无向图中定义顶点Vi与Vj之间的路径为从Vi到达Vj的一个（     ）。",
+   "options": [
+    "边的权值总和",
+    "顶点序列",
+    "边的条数",
+    "边序列"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第3题",
+   "questionType": "single",
+   "searchText": "在无向图中定义顶点Vi与Vj之间的路径为从Vi到达Vj的一个（     ）。 边的权值总和 顶点序列 边的条数 边序列 图结构 数据结构",
+   "explanation": "路径定义为顶点序列，相邻顶点之间由边连接。"
+  },
+  {
+   "id": "GQ004",
+   "number": 4,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "（      ）的邻接矩阵一定是对称矩阵。",
+   "options": [
+    "AOE",
+    "有向图",
+    "无向图",
+    "AOV"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第4题",
+   "questionType": "single",
+   "searchText": "（      ）的邻接矩阵一定是对称矩阵。 AOE 有向图 无向图 AOV 图结构 数据结构",
+   "explanation": "无向图的邻接矩阵关于主对角线对称。"
+  },
+  {
+   "id": "GQ005",
+   "number": 5,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "有向图G采用邻接矩阵存储结构，存储关系的二维数组是A，假设顶点vi的存储位置为i，则顶点vi的入度为（    ）。",
+   "options": [
+    "第i列0元素的个数",
+    "第i列非0元素的个数",
+    "第i行非0元素的个数",
+    "第i行0元素的个数"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第5题",
+   "questionType": "single",
+   "searchText": "有向图G采用邻接矩阵存储结构，存储关系的二维数组是A，假设顶点vi的存储位置为i，则顶点vi的入度为（    ）。 第i列0元素的个数 第i列非0元素的个数 第i行非0元素的个数 第i行0元素的个数 图结构 数据结构",
+   "explanation": "有向图邻接矩阵中，入度对应第i列非零元个数（出度对应第i行）。"
+  },
+  {
+   "id": "GQ006",
+   "number": 6,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "可以判断出一个有向图是否有环（回路）的算法是（    ）。",
+   "options": [
+    "广度遍历",
+    "求关键路径",
+    "求最短路径",
+    "拓扑排序"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第6题",
+   "questionType": "single",
+   "searchText": "可以判断出一个有向图是否有环（回路）的算法是（    ）。 广度遍历 求关键路径 求最短路径 拓扑排序 图结构 数据结构",
+   "explanation": "对有向图做拓扑排序，若不能输出全部顶点则存在回路，故可判环。"
+  },
+  {
+   "id": "GQ007",
+   "number": 7,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "在一个有向图中，所有顶点的入度之和等于所有顶点的出度之和的（     ）。",
+   "options": [
+    "2倍",
+    "1倍",
+    "1/2",
+    "4倍"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第7题",
+   "questionType": "single",
+   "searchText": "在一个有向图中，所有顶点的入度之和等于所有顶点的出度之和的（     ）。 2倍 1倍 1/2 4倍 图结构 数据结构",
+   "explanation": "每条弧贡献一个入度和一个出度，故入度之和=出度之和=边数，即1倍。"
+  },
+  {
+   "id": "GQ008",
+   "number": 8,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "具有n个顶点的连通无向图，其边的个数至少为（     ）。",
+   "options": [
+    "nlogn",
+    "n+1",
+    "n-1",
+    "n"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第8题",
+   "questionType": "single",
+   "searchText": "具有n个顶点的连通无向图，其边的个数至少为（     ）。 nlogn n+1 n-1 n 图结构 数据结构",
+   "explanation": "n个顶点的连通无向图至少需要n−1条边（即一棵生成树）。"
+  },
+  {
+   "id": "GQ009",
+   "number": 9,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "要连通具有n个顶点的有向图，至少需要（    ）条边。",
+   "options": [
+    "n+1",
+    "n-1",
+    "n",
+    "2n"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第9题",
+   "questionType": "single",
+   "searchText": "要连通具有n个顶点的有向图，至少需要（    ）条边。 n+1 n-1 n 2n 图结构 数据结构",
+   "explanation": "n个顶点的有向图要强连通，至少需要n条弧（构成一个环）。"
+  },
+  {
+   "id": "GQ010",
+   "number": 10,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "n个顶点的完全有向图含有边的数目是（  ）。",
+   "options": [
+    "n*n",
+    "n*（n－1）",
+    "n（n＋1）",
+    "n／2"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第10题",
+   "questionType": "single",
+   "searchText": "n个顶点的完全有向图含有边的数目是（  ）。 n*n n*（n－1） n（n＋1） n／2 图结构 数据结构",
+   "explanation": "完全有向图任意两顶点间有两条相反方向的弧，共n(n−1)条。"
+  },
+  {
+   "id": "GQ011",
+   "number": 11,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "一个有n个顶点的图，最少有（     ）个连通分量。",
+   "options": [
+    "n-1",
+    "n",
+    "0",
+    "1"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第11题",
+   "questionType": "single",
+   "searchText": "一个有n个顶点的图，最少有（     ）个连通分量。 n-1 n 0 1 图结构 数据结构",
+   "explanation": "连通图的连通分量最少为1。"
+  },
+  {
+   "id": "GQ012",
+   "number": 12,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "一个有n个顶点的图，最多有（     ）个连通分量。",
+   "options": [
+    "n",
+    "0",
+    "n-1",
+    "1"
+   ],
+   "answer": [
+    0
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第12题",
+   "questionType": "single",
+   "searchText": "一个有n个顶点的图，最多有（     ）个连通分量。 n 0 n-1 1 图结构 数据结构",
+   "explanation": "n个顶点全为孤立点时连通分量最多，为n。"
+  },
+  {
+   "id": "GQ013",
+   "number": 13,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "用DFS遍历一个有向无环图，并在DFS递归返回（退栈）时输出相应的顶点元素，则输出的顶点序列是(     )。",
+   "options": [
+    "按自然顺序有序的",
+    "拓扑有序",
+    "逆拓扑有序",
+    "无序的"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第13题",
+   "questionType": "single",
+   "searchText": "用DFS遍历一个有向无环图，并在DFS递归返回（退栈）时输出相应的顶点元素，则输出的顶点序列是(     )。 按自然顺序有序的 拓扑有序 逆拓扑有序 无序的 图结构 数据结构",
+   "explanation": "DFS递归返回时输出顶点，得到的序列正好是拓扑序列的逆序。"
+  },
+  {
+   "id": "GQ014",
+   "number": 14,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "关于图的遍历，下列说法不正确的是（     ）。",
+   "options": [
+    "深度遍历是一个递归过程；",
+    "图的遍历是从给定的顶点出发将图中的每一个顶点访问且仅访问一次；",
+    "遍历的策略有两种：深度和广度；",
+    "深度遍历不适用于有向图；"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第14题",
+   "questionType": "single",
+   "searchText": "关于图的遍历，下列说法不正确的是（     ）。 深度遍历是一个递归过程； 图的遍历是从给定的顶点出发将图中的每一个顶点访问且仅访问一次； 遍历的策略有两种：深度和广度； 深度遍历不适用于有向图； 图结构 数据结构",
+   "explanation": "深度优先遍历对有向图同样适用，D项说法错误。"
+  },
+  {
+   "id": "GQ015",
+   "number": 15,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "下面关于图的存储的叙述中正确的是（     ）。",
+   "options": [
+    "图采用邻接矩阵存储结构，占用的存储空间大小只与图中边数有关，而与顶点个数无关。",
+    "图采用邻接矩阵存储结构，占用的存储空间大小与图中顶点个数和边数都有关。",
+    "图采用邻接表存储结构，占用的存储空间大小与图中边数和顶点个数都有关。",
+    "图采用邻接表存储结构，占用的存储空间大小只与图中边数有关，而与顶点个数无关."
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第15题",
+   "questionType": "single",
+   "searchText": "下面关于图的存储的叙述中正确的是（     ）。 图采用邻接矩阵存储结构，占用的存储空间大小只与图中边数有关，而与顶点个数无关。 图采用邻接矩阵存储结构，占用的存储空间大小与图中顶点个数和边数都有关。 图采用邻接表存储结构，占用的存储空间大小与图中边数和顶点个数都有关。 图采用邻接表存储结构，占用的存储空间大小只与图中边数有关，而与顶点个数无关. 图结构 数据结构",
+   "explanation": "邻接矩阵空间只与顶点数有关；邻接表空间与顶点数和边数都有关。"
+  },
+  {
+   "id": "GQ016",
+   "number": 16,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "图采用邻接表存储结构，进行深度优先遍历类似于二叉树的（     ）。",
+   "options": [
+    "层次（广度）遍历",
+    "后序（后根）遍历",
+    "中序（中根）遍历",
+    "前序（先根）遍历"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第16题",
+   "questionType": "single",
+   "searchText": "图采用邻接表存储结构，进行深度优先遍历类似于二叉树的（     ）。 层次（广度）遍历 后序（后根）遍历 中序（中根）遍历 前序（先根）遍历 图结构 数据结构",
+   "explanation": "邻接表的DFS先访问根再深入，类似二叉树的先根（前序）遍历。"
+  },
+  {
+   "id": "GQ017",
+   "number": 17,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "求最短路径的Dijkstra算法采用的是贪心策略。关于该算法，下面不正确的描述是(     )。",
+   "options": [
+    "按路径长度不减的顺序依次求出各条最短路径；",
+    "每次总是选择一个离新求出的路径终点（顶点）距离最近的一个顶点",
+    "要求的下一条最短路径要么直达，要么只经过已经求出的最短路径的终点（顶点）；",
+    "每次总是选择一个未求出且离起点（顶点）路径长度最短的一个顶点；"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第17题",
+   "questionType": "single",
+   "searchText": "求最短路径的Dijkstra算法采用的是贪心策略。关于该算法，下面不正确的描述是(     )。 按路径长度不减的顺序依次求出各条最短路径； 每次总是选择一个离新求出的路径终点（顶点）距离最近的一个顶点 要求的下一条最短路径要么直达，要么只经过已经求出的最短路径的终点（顶点）； 每次总是选择一个未求出且离起点（顶点）路径长度最短的一个顶点； 图结构 数据结构",
+   "explanation": "Dijkstra每次从\"未确定\"顶点中选距源点最近者，而非距新终点最近者。"
+  },
+  {
+   "id": "GQ018",
+   "number": 18,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "图结构的广度优先搜索遍历算法中使用了（     ）数据结构。",
+   "options": [
+    "堆栈",
+    "都不正确",
+    "队列",
+    "堆栈和队列"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第18题",
+   "questionType": "single",
+   "searchText": "图结构的广度优先搜索遍历算法中使用了（     ）数据结构。 堆栈 都不正确 队列 堆栈和队列 图结构 数据结构",
+   "explanation": "广度优先搜索按层扩展，用队列实现。"
+  },
+  {
+   "id": "GQ019",
+   "number": 19,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "在一个有向图的邻接表中，每个顶点单链表中结点的个数等于该顶点的(     )。",
+   "options": [
+    "出边数",
+    "度",
+    "度-1",
+    "入边数"
+   ],
+   "answer": [
+    0
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第19题",
+   "questionType": "single",
+   "searchText": "在一个有向图的邻接表中，每个顶点单链表中结点的个数等于该顶点的(     )。 出边数 度 度-1 入边数 图结构 数据结构",
+   "explanation": "有向图邻接表中，每个顶点的单链表存的是它的出边，结点数=出度。"
+  },
+  {
+   "id": "GQ020",
+   "number": 20,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "对于一个有向图，若一个顶点的度为k1，出度为k2，则对应逆邻接表中该顶点单链表中的边结点数为(      )。",
+   "options": [
+    "k2",
+    "k1-k2",
+    "k1+k2",
+    "k1"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第20题",
+   "questionType": "single",
+   "searchText": "对于一个有向图，若一个顶点的度为k1，出度为k2，则对应逆邻接表中该顶点单链表中的边结点数为(      )。 k2 k1-k2 k1+k2 k1 图结构 数据结构",
+   "explanation": "逆邻接表存的是入边，结点数=入度=度−出度=k1−k2。"
+  },
+  {
+   "id": "GQ021",
+   "number": 21,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "在一个具有n个顶点和e条边的无向图的邻接表存储结构中，边结点（邻接表中的结点）的个数为(    ）。",
+   "options": [
+    "n*e",
+    "n",
+    "2*e",
+    "e"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第21题",
+   "questionType": "single",
+   "searchText": "在一个具有n个顶点和e条边的无向图的邻接表存储结构中，边结点（邻接表中的结点）的个数为(    ）。 n*e n 2*e e 图结构 数据结构",
+   "explanation": "无向图每条边在两个顶点的链表中各出现一次，故边结点数为2e。"
+  },
+  {
+   "id": "GQ022",
+   "number": 22,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "假设一个无向图中包含有k个连通分量，若要按照深度优先遍历所有顶点，则必须调用()次从某顶点深度优先搜索遍历的算法。",
+   "options": [
+    "1",
+    "k",
+    "k+1",
+    "k-1"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第22题",
+   "questionType": "single",
+   "searchText": "假设一个无向图中包含有k个连通分量，若要按照深度优先遍历所有顶点，则必须调用()次从某顶点深度优先搜索遍历的算法。 1 k k+1 k-1 图结构 数据结构",
+   "explanation": "每调用一次DFS遍历完一个连通分量，共k个分量需调用k次。"
+  },
+  {
+   "id": "GQ023",
+   "number": 23,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "在一个无向图中，如果两个顶点之间的路径长度为k，则该路径上的顶点个数为（    ）。",
+   "options": [
+    "k",
+    "2k",
+    "k+1",
+    "k+2"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第23题",
+   "questionType": "single",
+   "searchText": "在一个无向图中，如果两个顶点之间的路径长度为k，则该路径上的顶点个数为（    ）。 k 2k k+1 k+2 图结构 数据结构",
+   "explanation": "路径长度k表示经过k条边，顶点数为k+1。"
+  },
+  {
+   "id": "GQ024",
+   "number": 24,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "已知无向加权图如下，按Kruskal 方法求最小生成树。第5次选中的边是（      ）。",
+   "options": [
+    "（1，2）",
+    "（0，3）",
+    "（4，5）",
+    "（2，3）"
+   ],
+   "answer": [
+    0
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [
+    "assets/questions/graph-quiz/q24.png"
+   ],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第24题",
+   "questionType": "single",
+   "searchText": "已知无向加权图如下，按Kruskal 方法求最小生成树。第5次选中的边是（      ）。 （1，2） （0，3） （4，5） （2，3） 图结构 数据结构",
+   "explanation": "Kruskal按权值从小到大选边（不成环），第5条被选中的边是（1，2），权为5。"
+  },
+  {
+   "id": "GQ025",
+   "number": 25,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "一个具有n个顶点、n条边的无向图，则下面正确的是（      ）。",
+   "options": [
+    "一定有环",
+    "一定不连通",
+    "一定无环",
+    "一定连通"
+   ],
+   "answer": [
+    0
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第25题",
+   "questionType": "single",
+   "searchText": "一个具有n个顶点、n条边的无向图，则下面正确的是（      ）。 一定有环 一定不连通 一定无环 一定连通 图结构 数据结构",
+   "explanation": "n个顶点n条边的无向图必有环；连通时是恰含一个环的图。"
+  },
+  {
+   "id": "GQ026",
+   "number": 26,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "一个有28条边的非连通无向图至少有（    ）顶点。",
+   "options": [
+    "9",
+    "7",
+    "10",
+    "8"
+   ],
+   "answer": [
+    0
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第26题",
+   "questionType": "single",
+   "searchText": "一个有28条边的非连通无向图至少有（    ）顶点。 9 7 10 8 图结构 数据结构",
+   "explanation": "非连通图边数最多为(n−1)(n−2)/2，令其≥28得n≥9，故至少有9个顶点。"
+  },
+  {
+   "id": "GQ027",
+   "number": 27,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "有图采用邻接矩阵存储，表示关系的二维数组如下，则各个顶点的度是（　　）。（矩阵按行：0 1 0 1；0 0 1 1；0 1 0 0；1 0 0 0）",
+   "options": [
+    "4，4，2，2",
+    "2，2，1，1",
+    "1，2，1，2",
+    "3，4，2，3"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第27题",
+   "questionType": "single",
+   "searchText": "有图采用邻接矩阵存储，表示关系的二维数组如下，则各个顶点的度是（　　）。（矩阵按行：0 1 0 1；0 0 1 1；0 1 0 0；1 0 0 0） 4，4，2，2 2，2，1，1 1，2，1，2 3，4，2，3 图结构 数据结构",
+   "explanation": "无向图邻接矩阵第i行非零元个数即顶点i的度：3，4，2，3。"
+  },
+  {
+   "id": "GQ028",
+   "number": 28,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "无向图G有23条边，度为4的顶点有5个，度为3的顶点有4个，其余都是度为2的顶点。则图G最多有（    ）个顶点。",
+   "options": [
+    "11",
+    "15",
+    "12",
+    "16"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第28题",
+   "questionType": "single",
+   "searchText": "无向图G有23条边，度为4的顶点有5个，度为3的顶点有4个，其余都是度为2的顶点。则图G最多有（    ）个顶点。 11 15 12 16 图结构 数据结构",
+   "explanation": "度数和=2×23=46；4度顶点5个、3度顶点4个共32，余14由度2顶点分摊需7个，共16个顶点。"
+  },
+  {
+   "id": "GQ029",
+   "number": 29,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "若图的邻接矩阵中主对角线上的元素全为0，其余元素全为1，则可以断定该图一定是（）。",
+   "options": [
+    "无向图",
+    "有向图",
+    "非加权图",
+    "完全图"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第29题",
+   "questionType": "single",
+   "searchText": "若图的邻接矩阵中主对角线上的元素全为0，其余元素全为1，则可以断定该图一定是（）。 无向图 有向图 非加权图 完全图 图结构 数据结构",
+   "explanation": "主对角线为0、其余全为1的邻接矩阵对应完全图。"
+  },
+  {
+   "id": "GQ030",
+   "number": 30,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "假设图的顶点存储已经确定，下面关于图的存储结构的表述中正确的是（    ）。",
+   "options": [
+    "邻接矩阵不唯一，邻接表唯一；",
+    "邻接矩阵、邻接表都不唯一；",
+    "邻接矩阵和邻接表都唯一；",
+    "邻接矩阵唯一，邻接表不唯一；"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第30题",
+   "questionType": "single",
+   "searchText": "假设图的顶点存储已经确定，下面关于图的存储结构的表述中正确的是（    ）。 邻接矩阵不唯一，邻接表唯一； 邻接矩阵、邻接表都不唯一； 邻接矩阵和邻接表都唯一； 邻接矩阵唯一，邻接表不唯一； 图结构 数据结构",
+   "explanation": "顶点顺序确定后邻接矩阵唯一；邻接表中邻接点次序可不同，故不唯一。"
+  },
+  {
+   "id": "GQ031",
+   "number": 31,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "图采用邻接表存储结构时，如果邻接表中的边结点个数是奇数，则有（    ）。",
+   "options": [
+    "图是无向图；",
+    "图中的顶点个数为偶数；",
+    "图中的顶点个数为奇数；",
+    "图是有向图；"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第31题",
+   "questionType": "single",
+   "searchText": "图采用邻接表存储结构时，如果邻接表中的边结点个数是奇数，则有（    ）。 图是无向图； 图中的顶点个数为偶数； 图中的顶点个数为奇数； 图是有向图； 图结构 数据结构",
+   "explanation": "无向图邻接表边结点数为2e（偶数）；出现奇数说明是有向图。"
+  },
+  {
+   "id": "GQ032",
+   "number": 32,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "假设有向图有n个顶点、e条边，采用邻接表存储结构。要删除与某顶点v相关的所有边时，时间复杂性为（    ）。",
+   "options": [
+    "O(e)",
+    "O(n+e)",
+    "O(n)",
+    "O(n*e)"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第32题",
+   "questionType": "single",
+   "searchText": "假设有向图有n个顶点、e条边，采用邻接表存储结构。要删除与某顶点v相关的所有边时，时间复杂性为（    ）。 O(e) O(n+e) O(n) O(n*e) 图结构 数据结构",
+   "explanation": "删除与顶点v相关的所有边需扫描邻接表，复杂度O(n+e)。"
+  },
+  {
+   "id": "GQ033",
+   "number": 33,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "采用深度优先遍历方式遍历一个非连通的无向图，则调用从某顶点深度遍历图算法的次数是（    ）。",
+   "options": [
+    "图的边数",
+    "图的顶点数",
+    "图的连通分量个数",
+    "不确定"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第33题",
+   "questionType": "single",
+   "searchText": "采用深度优先遍历方式遍历一个非连通的无向图，则调用从某顶点深度遍历图算法的次数是（    ）。 图的边数 图的顶点数 图的连通分量个数 不确定 图结构 数据结构",
+   "explanation": "非连通图需从每个连通分量各选一个起点，调用次数=连通分量数。"
+  },
+  {
+   "id": "GQ034",
+   "number": 34,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "有如下无向图，下面不是其广度优先遍历序列的是（    ）。",
+   "options": [
+    "dbcahefg",
+    "abcdhefg",
+    "hcabdegf",
+    "eafgbhcd"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [
+    "assets/questions/graph-quiz/q34.png"
+   ],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第34题",
+   "questionType": "single",
+   "searchText": "有如下无向图，下面不是其广度优先遍历序列的是（    ）。 dbcahefg abcdhefg hcabdegf eafgbhcd 图结构 数据结构",
+   "explanation": "从a出发的BFS，b、c同层，d、h在下一层，abcdhefg的顺序不满足BFS规则。"
+  },
+  {
+   "id": "GQ035",
+   "number": 35,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "有AOV如下，对其进行拓扑排序，得到的不同的拓扑序列个数是（    ）。",
+   "options": [
+    "1",
+    "4",
+    "3",
+    "2"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [
+    "assets/questions/graph-quiz/q35.png"
+   ],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第35题",
+   "questionType": "single",
+   "searchText": "有AOV如下，对其进行拓扑排序，得到的不同的拓扑序列个数是（    ）。 1 4 3 2 图结构 数据结构",
+   "explanation": "该AOV图可得到3个不同的拓扑序列。"
+  },
+  {
+   "id": "GQ036",
+   "number": 36,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "关于最小生成树，下面正确的说法是（    ）。",
+   "options": [
+    "所有权值最小的边一定会出现在所有最小生成树中",
+    "分别采用PRIM（普里姆）、KRUSKAL(克鲁斯卡尔)算法求得的最小生成树一定是不同的；",
+    "采用PRIM（普里姆）算法从不同顶点开始得到的最小生成树都相同；",
+    "最小生成树的代价是唯一的；"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第36题",
+   "questionType": "single",
+   "searchText": "关于最小生成树，下面正确的说法是（    ）。 所有权值最小的边一定会出现在所有最小生成树中 分别采用PRIM（普里姆）、KRUSKAL(克鲁斯卡尔)算法求得的最小生成树一定是不同的； 采用PRIM（普里姆）算法从不同顶点开始得到的最小生成树都相同； 最小生成树的代价是唯一的； 图结构 数据结构",
+   "explanation": "最小生成树的代价（总权值）唯一，但生成树本身可能不唯一。"
+  },
+  {
+   "id": "GQ037",
+   "number": 37,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "假设有有向加权图如下，采用迪杰斯特拉(Dijkstra)算法求从顶点1到其他各个顶点的最短路径。依次求出的各条最短路径的终点分别是（    ）。",
+   "options": [
+    "5，2，3，4，6",
+    "5，2，6，3，4",
+    "5，2，3，6，4",
+    "5，2，4，3，6"
+   ],
+   "answer": [
+    2
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [
+    "assets/questions/graph-quiz/q37.png"
+   ],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第37题",
+   "questionType": "single",
+   "searchText": "假设有有向加权图如下，采用迪杰斯特拉(Dijkstra)算法求从顶点1到其他各个顶点的最短路径。依次求出的各条最短路径的终点分别是（    ）。 5，2，3，4，6 5，2，6，3，4 5，2，3，6，4 5，2，4，3，6 图结构 数据结构",
+   "explanation": "Dijkstra按距离递增依次确定顶点，顺序为5，2，3，6，4。"
+  },
+  {
+   "id": "GQ038",
+   "number": 38,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "有某工程的AOE如下，包含a-h共8个活动。通过加快若干活动的进度可以缩短工程的工期。在下列选项中，加快其进度就可以缩短工程工期的是（    ）。",
+   "options": [
+    "f 和 h",
+    "f 和 d",
+    "c 和 e",
+    "d 和 c"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [
+    "assets/questions/graph-quiz/q38.png"
+   ],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第38题",
+   "questionType": "single",
+   "searchText": "有某工程的AOE如下，包含a-h共8个活动。通过加快若干活动的进度可以缩短工程的工期。在下列选项中，加快其进度就可以缩短工程工期的是（    ）。 f 和 h f 和 d c 和 e d 和 c 图结构 数据结构",
+   "explanation": "只有关键活动（位于关键路径上）加快才能缩短工期，f与d符合。"
+  },
+  {
+   "id": "GQ039",
+   "number": 39,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "有某工程的AOV如下，对其进行拓扑排序，得到的拓扑序列可能是（    ）。",
+   "options": [
+    "3，1，4，2，5，6",
+    "3，1，2，4，5，6",
+    "3，1，2，4，6，5",
+    "3，1，4，2，6，5"
+   ],
+   "answer": [
+    3
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [
+    "assets/questions/graph-quiz/q39.png"
+   ],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第39题",
+   "questionType": "single",
+   "searchText": "有某工程的AOV如下，对其进行拓扑排序，得到的拓扑序列可能是（    ）。 3，1，4，2，5，6 3，1，2，4，5，6 3，1，2，4，6，5 3，1，4，2，6，5 图结构 数据结构",
+   "explanation": "按入度为0依次取点，可得拓扑序列3，1，4，2，6，5。"
+  },
+  {
+   "id": "GQ040",
+   "number": 40,
+   "chapter": "graph-quiz",
+   "topic": "图结构",
+   "stem": "有图G定义如下，顶点b的度为（　　）。G=(V,E)，V={a,b,c,d,e,f}，E={(a,b),(b,c),(b,d),(b,e)}",
+   "options": [
+    "5",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": [
+    1
+   ],
+   "answerSource": "reviewed",
+   "mode": "text",
+   "images": [],
+   "source": "第4次测验（图结构）",
+   "sourceCode": "DS-QUIZ4",
+   "originalNumber": "第40题",
+   "questionType": "single",
+   "searchText": "有图G定义如下，顶点b的度为（　　）。G=(V,E)，V={a,b,c,d,e,f}，E={(a,b),(b,c),(b,d),(b,e)} 5 4 2 3 图结构 数据结构",
+   "explanation": "与b相连的边有(a,b)、(b,c)、(b,d)、(b,e)，故b的度为4。"
+  }
+ ]
+}
