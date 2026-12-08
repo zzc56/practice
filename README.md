@@ -43,7 +43,7 @@ docker compose logs -f --tail=50
 curl http://127.0.0.1:8080/api/health
 ```
 
-返回的 JSON 包含 `"ok": true` 和 `"total": 2927`。
+返回的 JSON 包含 `"ok": true` 和 `"total": 2887`。
 
 ### 域名和 HTTPS
 
